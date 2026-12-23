@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/github/contributors/sohaamir/neuro_resources" alt="Contributors"></a> <a href="https://github.com/sohaamir/neuro_resources" target="_blank">
   <img src="https://img.shields.io/github/stars/sohaamir/neuro_resources?style=social" alt="GitHub stars"></a>
 
-This collection of resources aims to support cognitive neuroscientists, researchers, and students develop skills and create opportunities in the psychological sciences.
+This collection of resources aims to help cognitive neuroscientists, researchers, and students develop skills and create opportunities in the psychological sciences.
 
 <style>
 .grid-container {
