@@ -56,7 +56,7 @@ Struggling to grasp the fundamentals of MRI/fMRI? Want to quickly refresh your m
 
 - [Questions and Answers in MRI](https://mriquestions.com/index.html) Ever had a question about the basis of MRI/fMRI? Written from the perspective of a physicist, this website was specifically made to answer these questions. Created by Allen Elster, Washington University School of Medicine.
 
-- [fMRI Bootcamp](https://cbmm.mit.edu/fmri-bootcamp) A lecture series on fMRI, both conceptual and methodological by Rebecca Saxe, MIT.
+- [fMRI Bootcamp](https://ocw.mit.edu/courses/res-9-005-fmri-bootcamp-fall-2017/) A lecture series on fMRI, both conceptual and methodological by Rebecca Saxe, MIT.
 
 - [MIT 9.13 The Human Brain, Spring 2019](https://www.youtube.com/playlist?list=PLUl4u3cNGP60IKRN_pFptIBxeiMc0MCJP) A course which 'surveys the core perceptual and cognitive abilities of the human mind and explores how they are implemented in the brain'. Delivered by Nancy Kanwisher, MIT.
 
@@ -72,9 +72,9 @@ Time to put that knowledge into action. These guides exclusively cover MRI/fMRI 
 #### Analysis of fMRI data
 - [Introduction to Working with MRI Data in Python](https://carpentries-incubator.github.io/SDC-BIDS-IntroMRI/index.html) A Software Carpentries course covering MRI file types, organisational formats (e.g., BIDS) and working with open datasets.
 
-- [Andy's Brain Book](https://andysbrainbook.readthedocs.io/en/latest/) The OG of neuroimaging tutorials. I don't know many trainee neuroimagers who hasn't used Andy's amazing guides. Highly recommended to check out his [YouTube channel](https://www.youtube.com/@AndrewJahn) as well. Created by Andrew Jahn, University of Michigan.
+- [Andy's Brain Book](https://andysbrainbook.readthedocs.io/en/latest/) The OG of neuroimaging tutorials. I don't know many trainee neuroimagers who hasn't used Andy's amazing guides. Highly recommended to check out his [YouTube channel](https://www.youtube.com/c/AndrewJahn) as well. Created by Andrew Jahn, University of Michigan.
 
-- [NI-edu](https://lukas-snoek.com/NI-edu/index.html) A website covering two courses, “fMRI-introduction” (basic concepts and methodology of functional MRI (fMRI) research) and “fMRI-pattern-analysis” (machine-learning based ‘decoding’ and representational similarity analysis (RSA)), which are in a notebook format. Created by Lucas Snoek, University of Amsterdam.
+- [NI-edu](https://github.com/lukassnoek/NI-edu) A GitHub repository covering two courses, “fMRI-introduction” (basic concepts and methodology of functional MRI (fMRI) research) and “fMRI-pattern-analysis” (machine-learning based ‘decoding’ and representational similarity analysis (RSA)), which are in a notebook format. Created by Lucas Snoek, University of Amsterdam.
 
 - [U of A: Neuroimaging Core Documentation](https://neuroimaging-core-docs.readthedocs.io/en/latest/index.html) Docs covering a range of neuroimaging tutorials including BIDS, ANTS, FSL, ITK-SNAP and more. Created by Dianne Paterson, University of Arizona.
 
@@ -85,7 +85,7 @@ Time to put that knowledge into action. These guides exclusively cover MRI/fMRI 
 
 - [NEURO Python and GLM](https://github.com/N-HEDGER/NEURO_Python) An interactive guide to using Python for fMRI data analysis, as well as a visual demonstration of concepts in neuroimaging such as proprcessing and the General Linear Model (GLM). The more basic overview of FSL/FEAT and GLM stuff is [here](https://github.com/N-HEDGER/training-fens/tree/main/UoReading). Materials by Nick Hedger, University of Reading.
 
-- [Dartbrains](https://dartbrains.org/content/intro.html) A notebook style introduction to neuroimaging in Python. The materials cover how scanner generates data, how psychological states can be probed in the scanner, and how this data can be processed and analyzed. Created by Luke Chang, Dartmouth College.
+- [Dartbrains](https://dartbrains.org/) A notebook style introduction to neuroimaging in Python. The materials cover how scanner generates data, how psychological states can be probed in the scanner, and how this data can be processed and analyzed. Created by Luke Chang, Dartmouth College.
 
 - [BrainIAK](https://brainiak.org/tutorials/) Tutorials for more advanced fMRI analysis including machine learning and real-time fMRI.
 
@@ -169,7 +169,7 @@ Resources for learning how to use computational models for understanding brain (
 ### Tutorials/online books
 - [The Deep Reinforcement Learning Course on Hugging Face](https://huggingface.co/learn/deep-rl-course/unit0/introduction) A practical, hands-on course in Deep Reinforcement Learning, from beginner to expert level.
 
-- [Behavioural Modeling](https://hannekedenouden.ruhosting.nl/RLtutorial/Instructions.html) A two-part course covering how to model cognitive behaviour using MATLAB. The first part on standard reinforcement learning models is written by Hanneke den Ouden (Donders Institute), with the second section on Bayesian learning models written by Jill O'Reilly (Oxford University).
+- [Behavioural Modeling (archived)](https://web.archive.org/web/20240915174610/http://hannekedenouden.ruhosting.nl/RLtutorial/Instructions.html) A two-part course covering how to model cognitive behaviour using MATLAB. The first part on standard reinforcement learning models is written by Hanneke den Ouden (Donders Institute), with the second section on Bayesian learning models written by Jill O'Reilly (Oxford University).
 
 - [Neuromatch Academy Computational Neuroscience Course](https://compneuro.neuromatch.io/tutorials/intro.html) A wide-spanning curriculum that covers most areas of computational neuroscience. Some material may be more relevant than others, e.g., Modeling, Reinforcement Learning.
 
@@ -204,7 +204,7 @@ Resources for learning how to use computational models for understanding brain (
 ### Workshops/Groups/Summer Schools
 - [Computational Psychiatry Course Zurich](https://www.translationalneuromodeling.org/cpcourse/) A leading 6-day course organized by the Translational Neuromodeling Unit (TNU), University of Zurich & ETH Zurich designed to provide MSc and PhD students, scientists clinicians and anyone interested in Computational Psychiatry with the necessary toolkit to master challenges in computational psychiatry research. Whilst the workshop is delivered yearly in person, resources for past courses are made available.
 
-- [London-New York Computational Psychiatry course](https://www.cpcourse.org/) CPC++ is 'a hybrid course/conference format to equip the next generation of scientists and clinicians who study mental disorders with the tools to understand, to build, to analyse and to critically evaluate computational models of mental function and dysfunction'.
+- [London-New York Computational Psychiatry course (archived)](https://web.archive.org/web/20231209190236/https://www.cpcourse.org/) CPC++ is 'a hybrid course/conference format to equip the next generation of scientists and clinicians who study mental disorders with the tools to understand, to build, to analyse and to critically evaluate computational models of mental function and dysfunction'.
 
 - [COSMOS](https://cosmos-konstanz.github.io/) A yearly summer school, the Computational Summer school on Modeling Social and collective behavior (COSMOS) 'is designed to provide attendees from diverse fields (e.g., psychology, economics, neuroscience, biology, computer science, etc…) and career stages (master, PhD, postdoc, and junior PI) with the computational skills required to tackle emerging challenges in understanding social learning and collective behaviour'. Materials for past schools are made available. Organised by Charley Wu (Tubingen) and Wataru Toyokawa (Konstanz/RIKEN).
 
@@ -217,7 +217,7 @@ Resources for learning how to use computational models for understanding brain (
 ### Seminar series
 - [Transcontinental Computational Psychiatry Workgroup (TCPW)](https://www.quentinhuys.com/tcpw/) A monthly speaker series featuring leading academics in the field of computational psychiatry. Past videos of speakers are available on the website. Organised by Quentin Huys (UCL), Martin Paulus (Laureate Institute) and Michael Browning (Oxford).
 
-- [Computational Psychiatry Seminar Series](https://seowxft.github.io/cptalks/) A weekly, academic term time, computational psychiatry seminar series covering topics ranging from theoretical and basic neuroscience/psychology, to clinical and translational studies. Organised by Tricia Seow and Xin Zhang, at The Max Planck UCL Centre for Computational Psychiatry and Ageing Research.
+- [Computational Psychiatry Seminar Series](https://www.mps-ucl-centre.mpg.de/215510/computational-psychiatry-seminar) A weekly, academic term time, computational psychiatry seminar series covering topics ranging from theoretical and basic neuroscience/psychology, to clinical and translational studies. Organised by Jade Serfaty and Yaniv Abir, at The Max Planck UCL Centre for Computational Psychiatry and Ageing Research.
 
 - [World Wide](https://world-wide.org/) A website listing talks, conferences, workshops, jobs and podcasts from across the sciences, including neuroscience.
 
@@ -266,8 +266,8 @@ There are loads and loads of online programming courses and resources, I have ch
 - [swirl](https://swirlstats.com/) An R package which teaches you R programming and data science interactively from within the R console.
 
 ### Python
-- [Michael Notter's Introduction to Python](https://miykael.github.io/nipype_tutorial/notebooks/introduction_Python.html) Uses an interactive notebook format.
-- [Lucas Snoek's Introduction to Python](https://lukas-snoek.com/introPy/solutions/week_1/0_introduction.html) Also uses an interactive `Jupyter` notebook format.
+- [Michael Notter's Introduction to Python](https://miykael.github.io/nipype_tutorial/notebooks/introduction_python.html) Uses an interactive notebook format.
+- [Lucas Snoek's Introduction to Python](https://github.com/lukassnoek/introPy/blob/master/intropy/solutions/week_1/0_introduction.ipynb) Also uses an interactive `Jupyter` notebook format.
 - [The Python Graph Gallery](https://Python-graph-gallery.com/) The Python companion piece to Yan Holtz's R Graph Gallery.
 - [Programming with Python](https://swcarpentry.github.io/python-novice-inflammation/) Software Carpentries workshop introducing Python through a data analysis task.
 - [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/) The full text of Jake VanderPlas' book in `Jupyter` notebook format, covering NumPy, pandas, Matplotlib and scikit-learn.
@@ -350,7 +350,7 @@ There are loads and loads of online programming courses and resources, I have ch
 
 - [Seeing Theory](https://seeing-theory.brown.edu/) A visual guide to probability and statistics created by Daniel Kunin, Jingru Guo, Tyler Dae Devlin, and Daniel Xiang.
 
-- [Learning statistics with R](https://learningstatisticswithr.com/book/) A practical overview of statistics, learned practically through R. By Danielle Navarro, University of Adelaide.
+- [Learning statistics with R](https://learningstatisticswithr.com/) A practical overview of statistics, learned practically through R. By Danielle Navarro, University of Adelaide.
 
 - [Learning statistics with Python](https://ethanweed.github.io/pythonbook/landingpage.html) A Python adaptation of the 'Learning Statistics with R' by Ethan Weed, Aarhus University.
 
@@ -377,7 +377,7 @@ There are loads and loads of online programming courses and resources, I have ch
 
 - [Ben Lambert's website](https://ben-lambert.com/bayesian/) Resources for both a course on Bayesian statistics created for PhD students the University of Oxford and ‘The distribution zoo‘ a shiny app that allows a user to interactively investigate distributions. Created by Ben Lambert, University of Oxford. You can also check out his YouTube channel playlist on Bayesian statistics [here](https://www.youtube.com/watch?v=P_og8H-VkIY&list=PLwJRxp3blEvZ8AKMXOy0fc0cqT61GsKCG).
 
-- [Advanced Analysis Methods in Natural Resources and Environmental Science](https://kevintshoemaker.github.io/NRES-746/LECTURE6.html) Interactive lecture on Bayesian statistics, MCMC and Bayesian modeling as part of a course created by Kevin Shoemaker, University of Nevada, Reno.
+- [Advanced Analysis Methods in Natural Resources and Environmental Science](https://kevintshoemaker.github.io/NRES-746/Week9_MCMC.html) Interactive lecture on Bayesian statistics, MCMC and Bayesian modeling as part of a course created by Kevin Shoemaker, University of Nevada, Reno.
 
 - [An Introduction to Bayesian Data Analysis for Cognitive Science](https://vasishth.github.io/bayescogsci/book/) A GitHub online book for the 'relatively gentle introduction to carrying out Bayesian data analysis and cognitive modeling using the probabilistic programming language Stan'. Written by Bruno Nicenboim (Tilburg), Daniel Schad (Potsdam), and Shravan Vasishth (Potsdam).
 
@@ -449,7 +449,7 @@ Getting into a field as complicated and challenging as cognitive neuroscience ca
 
 - [Experimentology: An Open Science Approach to Experimental Psychology Methods](https://experimentology.io/) Experimentology, as described by the authors is 'the set of practices, findings, and approaches that enable the construction of robust, precise, and generalizable experiments'. Created as the foundational course for incoming graduate students in the Stanford psychology department, it provides guidance for preregistration, project management, data sharing, and reproducible report writing. Authored by: Michael C. Frank, Mika Braginsky, Julie Cachia, Nicholas A. Coles, Tom E. Hardwicke, Robert D. Hawkins, Maya B. Mathur and Rondeline Williams.
 
-- [Experiment Cookbook](https://experimentcookbook.com/) A guide book for programming experiments using oTree, a widely-used Python-based framework for behavioral experiments. Created by Ali Seyhun Saral and Austėja Kažemekaitytė.
+- [Experiment Cookbook](https://github.com/aseyq/experimentcookbook) A guide book for programming experiments using oTree, a widely-used Python-based framework for behavioral experiments. Created by Ali Seyhun Saral and Austėja Kažemekaitytė.
 
 - [FORRT](https://forrt.org/) The Framework for Open and Reproducible Research Training (FORRT) is a community of researchers and educators who develop and share materials for teaching open scholarship.
 
@@ -541,7 +541,7 @@ Open research initiatives are promoting the free availability of code, along wit
 - [GitHub](https://github.com/) No explanation needed, this is where you are right now!
 - [Zenodo](https://zenodo.org/) An open-access repository developed and maintained by CERN to facilitate the sharing, preservation, and citation of research outputs, including data, presentations and posters.
 - [Dryad](https://datadryad.org/stash) 'An open data publishing platform and a community committed to the open availability and routine re-use of all research data'.
-- [Code Ocean](https://site.codeocean.com/) A platform where researchers can provision, scale, collaborate, and reproduce computational scientific research by uploading reproducible workstations called 'capsules'.
+- [Code Ocean](https://codeocean.com/) A platform where researchers can provision, scale, collaborate, and reproduce computational scientific research by uploading reproducible workstations called 'capsules'.
 - [Collaborative Research in Computational Neuroscience](https://crcns.org/) An online data-hosting platform for experimental data sets testing computational models of the brain and new analysis methods. The data include physiological recordings from sensory and memory systems, as well as eye movement data.
 - [Figshare](https://plus.figshare.com/) Figshare is a multidisciplinary repository that supports a wide range of research outputs, including datasets, figures, images, posters, presentations, videos.
 - [GIN](https://gin.g-node.org/) A data repository made for neuroscience with built-in version control, ran by the German Neuroinformatics Node (G-Node).

@@ -49,7 +49,7 @@ I am deciding to focus specifically on those with a major focus on cognitive and
 
 - [The Organisation for Human Brain Mapping (OHBM)](https://www.humanbrainmapping.org/i4a/pages/index.cfm?pageid=1) 
 - [Cognitive Neuroscience Society (CNS)](https://www.cogneurosociety.org/)
-- [Cognitive Computational Neuroscience (CCN)](https://2024.ccneuro.org/)
+- [Cognitive Computational Neuroscience (CCN)](https://www.ccneuro.org/)
 - [Computational and Systems Neuroscience (COSYNE)](https://www.cosyne.org/)
 - [Cognitive Science Society](https://cognitivesciencesociety.org/)
 - [Society for Neuroscience (SfN)](https://www.sfn.org/)
@@ -83,7 +83,7 @@ I am deciding to focus specifically on those with a major focus on cognitive and
 ## Mentorship
 
 ### General
-- [OHBM Online International Mentoring Programme](https://www.ohbmtrainees.com/mentoring-programme)
+- [OHBM Online International Mentoring Programme](https://www.ohbmtrainees.com/mentoring-program)
 - [ALBA Network](https://www.alba.network/) A network working towards diversity and equity in the brain sciences, with events, awards and resources.
 - [Black In Neuro](https://www.blackinneuro.com/) A community supporting Black researchers in neuroscience-related fields through events, initiatives and programs.
 - [Women in Neuroscience Repo](https://www.winrepo.org/) A searchable listing of women working in neuroscience, useful for finding speakers, collaborators and mentors.
