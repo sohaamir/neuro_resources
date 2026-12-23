@@ -497,7 +497,6 @@ Artificial intelligence is now a pivotal component of academic work, whether we 
 - [ChatGPT](https://chat.openai.com/) Does this really need an introduction?
 - [Gemini](https://gemini.google.com/app) Google's version of ChatGPT.
 - [Claude](https://claude.ai/) Anthropic's answer to ChatGPT. More effective than GPT-4 and Gemini in my experience.
-- [GigaBrain](https://thegigabrain.com/) A LLM-like search-engine that scans billions of discussions on Reddit and other online communities to find the most useful posts and comments in response to your prompt.
 - [Perplexity](https://www.perplexity.ai/) An AI-powered search engine which provides answers alongside links to its sources.
 
 ### Programming assistants 
